@@ -1,0 +1,11 @@
+# Pliki tymczasowe systemu
+.DS_Store
+Thumbs.db
+
+# Pliki backupów konfiguracji
+*.bak
+*.old
+
+# Środowiska wirtualne Pythona
+venv/
+.env/
